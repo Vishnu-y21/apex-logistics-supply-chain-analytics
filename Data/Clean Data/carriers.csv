@@ -1,0 +1,26 @@
+Carrier_ID,Carrier_Name,Mode_Speciality,Avg_Cost_per_km,On_Time_Percentage,Contact_Number,Performance_Tier
+CR001,Ochoa Group Logistics,Air,11.79,85.85,257-681-9822x7160,Standard
+CR002,Moore-Jordan Logistics,Air,4.81,97.04,126-556-3070x43546,High Performer
+CR003,"Robinson, Young and Heath Logistics",Air,5.8,80.05,001-678-109-3464,Standard
+CR004,"Davis, Odom and Dillon Logistics",Rail,13.53,97.58,+1-558-277-2248x1092,High Performer
+CR005,"White, Lynn and Williams Logistics",Air,12.11,80.91,917.230.5563x1063,Standard
+CR006,Young and Sons Logistics,Rail,11.73,73.01,967.316.9761,Standard
+CR007,Baker Ltd Logistics,Rail,14.8,82.17,552.584.4102,Standard
+CR008,Morrow-Greer Logistics,Air,14.67,74.13,363-860-3746,Standard
+CR009,Bradley-Horton Logistics,Surface,4.12,96.72,066-575-5442x5931,High Performer
+CR010,Bates-Thomas Logistics,Rail,7.96,95.97,001-557-813-5377x2835,High Performer
+CR011,"Collins, Williams and White Logistics",Surface,14.69,72.46,634-051-6821,Standard
+CR012,Torres-Clark Logistics,Air,9.07,88.48,596.898.7503x69114,Standard
+CR013,Collier and Sons Logistics,Surface,3.9,86.47,563-750-1583,Standard
+CR014,"Campbell, Morris and Day Logistics",Surface,10.95,73.79,-9967,Standard
+CR015,Nguyen Ltd Logistics,Surface,6.13,79.14,543.704.9418x878,Standard
+CR016,"Conway, Allen and Schneider Logistics",Surface,11.41,91.33,193-846-0633,Standard
+CR017,Castaneda LLC Logistics,Surface,8.43,76.77,384.746.1390x4273,Standard
+CR018,Ward LLC Logistics,Air,4.63,92.33,001-815-662-5367,Standard
+CR019,"Arnold, Hooper and Floyd Logistics",Air,4.86,74.77,082-599-8184x799,Standard
+CR020,"Cook, Peck and Estrada Logistics",Surface,6.77,73.5,(768)034-3225,Standard
+CR021,Thompson-Harvey Logistics,Surface,14.58,76.02,001-741-551-9391x5642,Standard
+CR022,Robinson-Williams Logistics,Surface,8.56,94.72,970-774-6110,Standard
+CR023,Jackson Inc Logistics,Air,4.89,89.9,001-902-071-3572,Standard
+CR024,"Williams, Brown and Jackson Logistics",Rail,11.36,71.17,209-263-0803x3351,Standard
+CR025,Green-Obrien Logistics,Surface,4.78,90.62,798-680-9813,Standard

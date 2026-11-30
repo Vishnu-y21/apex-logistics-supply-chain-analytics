@@ -1,0 +1,45 @@
+{
+  "name": "FedEx Logistics Theme",
+  "dataColors": [
+    "#4D148C",
+    "#FF6600",
+    "#0D9488",
+    "#DC2626",
+    "#7C3AED",
+    "#475569",
+    "#F59E0B",
+    "#1E293B"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#0F172A",
+  "tableAccent": "#4D148C",
+  "good": "#0D9488",
+  "neutral": "#FF6600",
+  "bad": "#DC2626",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#FFFFFF" } } }],
+        "border": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#CBD5E1" } },
+            "radius": 8
+          }
+        ],
+        "title": [
+          {
+            "fontColor": { "solid": { "color": "#0F172A" } },
+            "fontFamily": "Segoe UI Semibold",
+            "fontSize": 11
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#F1F5F9" } }, "transparency": 0 }]
+      }
+    }
+  }
+}
