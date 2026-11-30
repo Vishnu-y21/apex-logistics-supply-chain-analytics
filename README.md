@@ -63,7 +63,7 @@ Raw Multi-Table Dataset (Excel)
 > *Tip: Place your exported high-resolution PNG screenshots inside an `/images` folder using the filenames below so they render automatically on GitHub.*
 
 ### 0. Executive Home Page
-
+![Home Page](Images/home_page.png)
 *Custom dark-mode landing experience featuring 3D multi-modal Apex Logistics fleet visuals and one-click navigation into all four analytical modules.*
 
 ### 1. Executive Overview
